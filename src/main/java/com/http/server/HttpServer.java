@@ -69,7 +69,7 @@ public class HttpServer {
 
     public static void main(String[] args) {
         //启动HTTP服务器
-        HttpServer server = new HttpServer(6175);//port可以改
+        HttpServer server = new HttpServer(8001);//port可以改
         server.start();
     }
 }
