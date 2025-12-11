@@ -341,7 +341,7 @@ src/
 
    - 对静态资源使用非法方法（例如 `POST /index.html`），或对登录/注册接口使用非 POST 方法时，返回 405。  
 
-     ![image-20251205003021711](https://hotori-typora.oss-cn-shanghai.aliyuncs.com/image-20251205003021711.png)
+     ![image-20251207173335620](https://hotori-typora.oss-cn-shanghai.aliyuncs.com/image-20251207173335620.png)
 
 4. **500 Internal Server Error**  
 

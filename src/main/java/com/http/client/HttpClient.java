@@ -443,7 +443,7 @@ public class HttpClient {
     }
 
     public static void main(String[] args) throws UnknownHostException {
-        HttpClient client = new HttpClient("127.0.0.1", 6175);
+        HttpClient client = new HttpClient("127.0.0.1", 8001);
         InetAddress localHost = InetAddress.getLocalHost();
         System.out.println("本机 IP: " + localHost.getHostAddress());
         client.startCommandLineInterface();
